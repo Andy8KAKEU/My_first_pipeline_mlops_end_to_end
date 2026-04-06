@@ -1,0 +1,5 @@
+test_ratio : 0.3
+random_state : 42
+automl_max_evals : 1
+gcp_project_id : "mlops-pipeline-2026"
+gcs_primary_folder : "nyc-2026/cleaned/yellow_tripdata_2025-08.parquet"
