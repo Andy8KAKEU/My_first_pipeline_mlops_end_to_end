@@ -131,3 +131,11 @@ uv add lightgbm hyperopt scikit-learn
 # authentification google cloud
 export GOOGLE_APPLICATION_CREDENTIALS="conf/local/mlops-pipeline-2026-d8ce68de1b87.json"
 
+
+# check
+## ruff
+### uvx ruff check
+### uvx ruff check --fix
+### uvx ruff format
+## ty
+### uvxty check
